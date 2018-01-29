@@ -1,1 +1,0 @@
-Rename Home to Hello
